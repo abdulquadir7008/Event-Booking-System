@@ -1,4 +1,4 @@
-# Advanced Multi-Tenant Event Booking System
+# Event Booking System
 
 ## Executive Summary
 
